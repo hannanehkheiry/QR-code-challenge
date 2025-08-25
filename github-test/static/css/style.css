@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+    font-family: "outfit-bold";
+    src: url(../fonts/Outfit-Bold.ttf);
+}
+@font-face {
+    font-family: "outfit-tin";
+    src: url(../fonts/Outfit-Regular.ttf);
+}
+.card h3{
+    font-family: "outfit-bold";
+    color:  hsl(218, 44%, 22%);
+    font-size: 20px;
+    font-weight: 700px;
+    margin: 15px 0;
+}
+.card p{
+   font-family: "outfit-tin";
+    color: hsl(216, 15%, 48%);
+    font-size: 15px;
+    font-weight: 400px;
+}
+body{
+    background:   hsl(212, 45%, 89%);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+img{
+    width: 250px;
+    height: 250px;
+    border-radius: 10px;
+}
+.card{
+    
+    background: hsl(0, 0%, 100%);
+    padding:  15px 15px 50px 15px;
+    border-radius: 20px;
+
+}
